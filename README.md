@@ -13,9 +13,6 @@ The goal was to observe practical effects of cache locality, memory layout, and 
 - `cache_analysis.cpp`  
   Benchmarks sequential, random, and strided memory access for different array sizes.
 
-- `matrix_cache_analysis.cpp`  
-  Compares row-major and column-major traversal and includes blocked access for matrix-style workloads.
-
 - `false_sharing.cpp`  
   Demonstrates performance impact when threads update variables that share the same cache line.
 
@@ -32,7 +29,6 @@ The goal was to observe practical effects of cache locality, memory layout, and 
 - temporal locality
 - cache lines
 - memory access patterns
-- matrix locality
 - false sharing
 - cache-aware optimization
 
